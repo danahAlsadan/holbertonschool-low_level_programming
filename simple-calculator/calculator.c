@@ -9,9 +9,9 @@
 int main(void)
 {
 	int choice;
-	int a;
-	int b;
-	int result;
+	double a;
+	double b;
+	double result;
 
 	printf("Simple Calculator\n");
 
@@ -35,35 +35,38 @@ int main(void)
 		{
 			printf("Invalid choice\n");
 		}
-		else if (choice == 1)
+		else
 		{
 			printf("A: ");
-			scanf("%d", &a);
+			scanf("%lf", &a);
 			printf("B: ");
-			scanf("%d", &b);
+			scanf("%lf", &b);
 
-			result = a + b;
-			printf("Result: %d\n", result);
-		}
-		else if (choice == 2)
-		{
-			printf("A: ");
-			scanf("%d", &a);
-			printf("B: ");
-			scanf("%d", &b);
-
-			result = a - b;
-			printf("Result: %d\n", result);
-		}
-		else if (choice == 3)
-		{
-			printf("A: ");
-			scanf("%d", &a);
-			printf("B: ");
-			scanf("%d", &b);
-
-			result = a * b;
-			printf("Result: %d\n", result);
+			if (choice == 1)
+			{
+				result = a + b;
+				printf("Result: %g\n", result);
+			}
+			else if (choice == 2)
+			{
+				result = a - b;
+				printf("Result: %g\n", result);
+			}
+			else if (choice == 3)
+			{
+				result = a * b;
+				printf("Result: %g\n", result);
+			}
+			else if (choice == 4)
+			{
+				if (b == 0.0)
+					printf("Error: division by zero\n");
+				else
+				{
+					result = a / b;
+					printf("Result: %g\n", result);
+				}
+			}
 		}
 	}
 
