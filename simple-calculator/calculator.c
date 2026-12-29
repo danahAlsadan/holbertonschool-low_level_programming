@@ -39,11 +39,20 @@ int main(void)
 		{
 			printf("A: ");
 			scanf("%d", &a);
-
 			printf("B: ");
 			scanf("%d", &b);
 
 			result = a + b;
+			printf("Result: %d\n", result);
+		}
+		else if (choice == 2)
+		{
+			printf("A: ");
+			scanf("%d", &a);
+			printf("B: ");
+			scanf("%d", &b);
+
+			result = a - b;
 			printf("Result: %d\n", result);
 		}
 	}
