@@ -9,6 +9,9 @@
 int main(void)
 {
 	int choice;
+	int a;
+	int b;
+	int result;
 
 	printf("Simple Calculator\n");
 
@@ -31,6 +34,17 @@ int main(void)
 		else if (choice < 1 || choice > 4)
 		{
 			printf("Invalid choice\n");
+		}
+		else if (choice == 1)
+		{
+			printf("A: ");
+			scanf("%d", &a);
+
+			printf("B: ");
+			scanf("%d", &b);
+
+			result = a + b;
+			printf("Result: %d\n", result);
 		}
 	}
 
